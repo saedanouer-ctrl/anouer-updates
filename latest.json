@@ -10,12 +10,12 @@
                 "size":  2350714
             },
     "lite":  {
-                 "version":  "26.0.251.0",
+                 "version":  "26.0.252.0",
                  "min":  "26.0.190.0",
                  "files":  70,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "46610a639982e20d856ccba8dcf945843d6e1e5cb6af416567f856f523e30e71",
-                 "size":  2350627
+                 "sha256":  "cf6447f8de267ac3fd7615fa06326871c7b14e80baed907e138aab9c5b2907a4",
+                 "size":  2350714
              },
     "notes":  [
                   "فاتورة المبيعات — نافذة الأذواق: بعد الضغط على «تأكيد» يرجع المؤشر مباشرة إلى خانة البحث عن الصنف، جاهزة لإدخال الصنف التالي."
