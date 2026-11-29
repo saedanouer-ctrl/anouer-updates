@@ -10,12 +10,12 @@
                 "size":  2350627
             },
     "lite":  {
-                 "version":  "26.0.250.0",
+                 "version":  "26.0.251.0",
                  "min":  "26.0.190.0",
-                 "files":  65,
+                 "files":  70,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "9e1864091eda2f05439c6286e577ec460685e7a0a5ede2b9475564de4cb0f26c",
-                 "size":  2312196
+                 "sha256":  "46610a639982e20d856ccba8dcf945843d6e1e5cb6af416567f856f523e30e71",
+                 "size":  2350627
              },
     "notes":  [
                   "طباعة الباركود — تصميم جديد «AUTO3»: تيكتان لكل صنف، تيكت لسعر القطعة وتيكت لسعر الكرتونة (مع عدد القطع) ومعه «سعر 5 وما فوق» — أبيض وأسود واضح للطابعة الحرارية.",
