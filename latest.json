@@ -10,12 +10,12 @@
                 "size":  2304396
             },
     "lite":  {
-                 "version":  "26.0.246.0",
+                 "version":  "26.0.247.0",
                  "min":  "26.0.190.0",
-                 "files":  62,
+                 "files":  65,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "bf1d3deaf0234a638569f1d3141a88b328b0d1146d53f86a6ebd3ee5ddcb50b1",
-                 "size":  2210059
+                 "sha256":  "26a2129d02ad35461eb72900103b704a152bf4221490114150684435c8fc17b3",
+                 "size":  2304396
              },
     "notes":  [
                   "التحديث التلقائي: عند فتح البرنامج يُثبَّت أي تحديث جديد وحده بعد 10 ثوانٍ (مع زر «لاحقاً» لوقت الزحمة) — بدون ضغط أي زر.",
