@@ -10,12 +10,12 @@
                 "size":  2376278
             },
     "lite":  {
-                 "version":  "26.0.254.0",
+                 "version":  "26.0.255.0",
                  "min":  "26.0.190.0",
                  "files":  72,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "c4f5c8debc1b1356fa73579948e128107847a1c58c59ae1f58ec301bba4f48e8",
-                 "size":  2375246
+                 "sha256":  "71fe714d118593fcd7099ae07ff96aca2f4dd6f22b86b52f79c4d921639c4a6b",
+                 "size":  2376279
              },
     "notes":  [
                   "مراجعة الأصناف — «وحدات القياس»: سطر واحد لكل وحدة (بدل تكرار الصنف لكل باركود)، مع عمود «الباركود» جديد، والبحث بالباركود يبقى يعمل.",
