@@ -10,12 +10,12 @@
                 "size":  2375246
             },
     "lite":  {
-                 "version":  "26.0.253.0",
+                 "version":  "26.0.254.0",
                  "min":  "26.0.190.0",
-                 "files":  70,
+                 "files":  72,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "9266f24a2bbecb2888fb1a4fc456c8b446304fddce45e815a36832804cf555c2",
-                 "size":  2356252
+                 "sha256":  "c4f5c8debc1b1356fa73579948e128107847a1c58c59ae1f58ec301bba4f48e8",
+                 "size":  2375246
              },
     "notes":  [
                   "الأصناف بالصور: شريط «المجموع» الجديد أسفل النافذة — عدد الأصناف والكمية والمبلغ لما أضفته للفاتورة، بعدّاد متحرك وتصميم 2026.",
