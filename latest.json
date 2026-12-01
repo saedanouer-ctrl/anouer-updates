@@ -10,12 +10,12 @@
                 "size":  2380568
             },
     "lite":  {
-                 "version":  "26.0.256.0",
+                 "version":  "26.0.257.0",
                  "min":  "26.0.190.0",
                  "files":  72,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "6d2c3e7b89b9a8cb97ab281dfe1f83b7ee50dc0e2bff0f346501d3530b4a6ba9",
-                 "size":  2379048
+                 "sha256":  "7a2219f2b609dc5f5d412f844f8ae5e0042c986aeb8b5c5c019b8ab6d53dcbf6",
+                 "size":  2380569
              },
     "notes":  [
                   "التعرف على الصنف بالكاميرا: القراءة بالاسم أذكى وأسرع — كلمات العلامة المميزة (مثل bimo · mini) لها وزن أكبر من الكلمات العامة (cookies)، والصنف يُضاف تلقائياً في ثانية حتى لو لم تكن له صورة، بدون إضافات خاطئة عند التشابه."
