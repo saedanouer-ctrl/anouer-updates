@@ -10,12 +10,12 @@
                 "size":  2379047
             },
     "lite":  {
-                 "version":  "26.0.255.0",
+                 "version":  "26.0.256.0",
                  "min":  "26.0.190.0",
                  "files":  72,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "71fe714d118593fcd7099ae07ff96aca2f4dd6f22b86b52f79c4d921639c4a6b",
-                 "size":  2376279
+                 "sha256":  "6d2c3e7b89b9a8cb97ab281dfe1f83b7ee50dc0e2bff0f346501d3530b4a6ba9",
+                 "size":  2379048
              },
     "notes":  [
                   "الأذواق: إدخال كود أو مسح باركود ذوق محدد (مثل MOKKA 78 أو كرتونته 15278) يفتح نافذة الأذواق مباشرة وهذا الذوق = 1 والمؤشر عليه — ومسح ذوق آخر والنافذة مفتوحة يزيده +1، وصنف آخر يؤكدها ويُضاف.",
