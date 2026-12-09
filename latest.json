@@ -10,12 +10,12 @@
                 "size":  3527718
             },
     "lite":  {
-                 "version":  "26.0.263.0",
+                 "version":  "26.0.267.0",
                  "min":  "26.0.190.0",
-                 "files":  147,
+                 "files":  164,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "70ae2d96aa87f71fb99d32736dde1319d77c5e82e8b07f5d3e521c46a996ee75",
-                 "size":  3344497
+                 "sha256":  "e3382deb2940244a839d5fe12125b8a1a9955e91b4838e12eadabb56d20d8f1d",
+                 "size":  3527719
              },
     "notes":  [
                   "جديد: «سعر البيع المقترح للمستهلك» في بطاقة الصنف، ويظهر في التيكت والفاتورة وتيكت الرف.",
