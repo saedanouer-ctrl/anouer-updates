@@ -10,12 +10,12 @@
                 "size":  3577093
             },
     "lite":  {
-                 "version":  "26.0.267.0",
+                 "version":  "26.0.274.0",
                  "min":  "26.0.190.0",
-                 "files":  164,
+                 "files":  167,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "e3382deb2940244a839d5fe12125b8a1a9955e91b4838e12eadabb56d20d8f1d",
-                 "size":  3527719
+                 "sha256":  "f0f53efe8fcfbe8dd37c7c25cb96e8a9e8d613b20d470ae51b899980d49f86e6",
+                 "size":  3577093
              },
     "notes":  [
                   "جديد: «أمانات العملاء» — السلعة المدفوعة اللي يخليها العميل عندك تتسجّل من فاتورة البيع وتتسلّم على دفعات.",
