@@ -10,12 +10,12 @@
                 "size":  3602742
             },
     "lite":  {
-                 "version":  "26.0.283.0",
+                 "version":  "26.0.289.0",
                  "min":  "26.0.190.0",
-                 "files":  172,
+                 "files":  173,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "c666193a508ef4329d4820029f91dd8e332d5c72621a2ae1afe16ae925a0ef75",
-                 "size":  3596010
+                 "sha256":  "09d5c815f9b1e71cb3ff27743372686b5ac180d92b5dfa7c38102f942486b368",
+                 "size":  3602743
              },
     "notes":  [
                   "أرباح الفاتورة: التكلفة الحقيقية من دفعات المخزن (ماشي 80% من السعر)، الكرتونة بعدد قطعها، خصم الفاتورة ينقص، ملخص ونسبة الربح لكل سطر.",
