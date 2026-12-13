@@ -10,12 +10,12 @@
                 "size":  3596009
             },
     "lite":  {
-                 "version":  "26.0.282.0",
+                 "version":  "26.0.283.0",
                  "min":  "26.0.190.0",
-                 "files":  171,
+                 "files":  172,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "2eec738134249bb89ade7f233c1f1e0c61e9a22046a5444229ed267c36d10d5f",
-                 "size":  3594641
+                 "sha256":  "c666193a508ef4329d4820029f91dd8e332d5c72621a2ae1afe16ae925a0ef75",
+                 "size":  3596010
              },
     "notes":  [
                   "البحث والباركود يخدمو بلوحة المفاتيح الفرنسية سواء Caps Lock مشعول ولا مطفي: الرموز (\u0026 é \" \u0027 ( … ç à) تتبدل لأرقام وحدها.",
