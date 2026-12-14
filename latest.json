@@ -10,12 +10,12 @@
                 "size":  3713968
             },
     "lite":  {
-                 "version":  "26.0.307.0",
+                 "version":  "26.0.308.0",
                  "min":  "26.0.190.0",
                  "files":  179,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "514e93c1fc5b8111711b04380c0d5e40d7bc2f3356143b535c51c8e720fb3459",
-                 "size":  3713499
+                 "sha256":  "ffd9dc087829aa136bf54971b41fe0c1ec7b95bb1a4c6ed148d81b2bb85976ef",
+                 "size":  3713968
              },
     "notes":  [
                   "قارئ الباركود: لوحة المفاتيح الفرنسية بلا Caps Lock ما بقاش يضيّع الرقم 6 — الباركودات الطوال واللي يبداو بـ 613 يتقراو مليح، وكمية آخر صنف ما تتبدّلش وحدها.",
