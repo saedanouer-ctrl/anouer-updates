@@ -10,12 +10,12 @@
                 "size":  3725431
             },
     "lite":  {
-                 "version":  "26.0.309.0",
+                 "version":  "26.0.313.0",
                  "min":  "26.0.190.0",
-                 "files":  179,
+                 "files":  180,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "4f0ab0ca9b9e67450d0a43e808374ac397e49a44ba2044d0a73c4ff1dc8b7095",
-                 "size":  3715080
+                 "sha256":  "90e16826f857cee81b55535a56a6290bcd666f42a06496d643351e625158ec18",
+                 "size":  3725431
              },
     "notes":  [
                   "تيكت AUTO: «📏 طول التيكت» في المعاينة، والتيكت تعمّر الملصق كامل بلا فراغ الفوق.",
