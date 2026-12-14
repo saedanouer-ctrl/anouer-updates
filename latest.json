@@ -10,12 +10,12 @@
                 "size":  3713499
             },
     "lite":  {
-                 "version":  "26.0.305.0",
+                 "version":  "26.0.307.0",
                  "min":  "26.0.190.0",
                  "files":  179,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "e94879fc4195cecbbbc202db3053944f3d01855e9738cff4a854372486db0adb",
-                 "size":  3711689
+                 "sha256":  "514e93c1fc5b8111711b04380c0d5e40d7bc2f3356143b535c51c8e720fb3459",
+                 "size":  3713499
              },
     "notes":  [
                   "طلبيات المتجر تدخل لـ ANOUER بضغطة: من لوحة المتجر زر «📥 إدخال الفاتورة إلى ANOUER» يفتح فاتورة مبيعات جاهزة (الأصناف، الكميات، الأسعار، الزبون والعنوان).",
