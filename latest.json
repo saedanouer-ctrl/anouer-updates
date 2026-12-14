@@ -10,12 +10,12 @@
                 "size":  3715080
             },
     "lite":  {
-                 "version":  "26.0.308.0",
+                 "version":  "26.0.309.0",
                  "min":  "26.0.190.0",
                  "files":  179,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "ffd9dc087829aa136bf54971b41fe0c1ec7b95bb1a4c6ed148d81b2bb85976ef",
-                 "size":  3713968
+                 "sha256":  "4f0ab0ca9b9e67450d0a43e808374ac397e49a44ba2044d0a73c4ff1dc8b7095",
+                 "size":  3715080
              },
     "notes":  [
                   "صور الأصناف: الصنف اللي بدّلتلو صورتو من بطاقة الصنف ما يبقاش يبان بـ «بطاقة اسم» في «الأصناف بالصور»، والأصناف اللي كانو هكا ترجعلهم صورتهم وحدها.",
