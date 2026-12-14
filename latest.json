@@ -10,12 +10,12 @@
                 "size":  3634766
             },
     "lite":  {
-                 "version":  "26.0.289.0",
+                 "version":  "26.0.303.0",
                  "min":  "26.0.190.0",
-                 "files":  173,
+                 "files":  174,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "09d5c815f9b1e71cb3ff27743372686b5ac180d92b5dfa7c38102f942486b368",
-                 "size":  3602743
+                 "sha256":  "b6f72fbf957357596deeb44bc6592cc0793807ffeced9d38cd05819fb7c670f6",
+                 "size":  3634767
              },
     "notes":  [
                   "الإضافات 2026: كل إضافة تجرّبها شهر مجاناً بضغطة، تلغيها بضغطة (مع تراجع)، ولا تفعّلها بكود التفعيل — وشارة واضحة على كل بطاقة.",
