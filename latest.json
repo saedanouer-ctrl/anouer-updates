@@ -10,12 +10,12 @@
                 "size":  3711689
             },
     "lite":  {
-                 "version":  "26.0.303.0",
+                 "version":  "26.0.305.0",
                  "min":  "26.0.190.0",
-                 "files":  174,
+                 "files":  179,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "b6f72fbf957357596deeb44bc6592cc0793807ffeced9d38cd05819fb7c670f6",
-                 "size":  3634767
+                 "sha256":  "e94879fc4195cecbbbc202db3053944f3d01855e9738cff4a854372486db0adb",
+                 "size":  3711689
              },
     "notes":  [
                   "تصميم التقارير 2027: بحث في كل التصاميم (Ctrl+F)، عدد التصاميم على كل مجلد، «نسخ التصميم»، علامة «⚡ يُطبع تلقائياً»، وتراجع على الحذف مع تنبيه إذا قسم يستعمل التصميم.",
