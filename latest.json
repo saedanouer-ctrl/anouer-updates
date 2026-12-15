@@ -10,12 +10,12 @@
                 "size":  3749392
             },
     "lite":  {
-                 "version":  "26.0.323.0",
+                 "version":  "26.0.328.0",
                  "min":  "26.0.190.0",
                  "files":  182,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "9b21fc7f5b7bc2e27c69bec0cc4b07b5e32e2e3381f6cfa87f12c86554039490",
-                 "size":  3744190
+                 "sha256":  "bb375abe789688eff4a9b7db10c8db5631cbdda503daa951df3f2eb8d54dc745",
+                 "size":  3749393
              },
     "notes":  [
                   "الأصناف بالصور (F10): صور GIF المتحرّكة تبان متحرّكة في البطاقات وفي صور المجموعات، وتتصغّر وحدها باش البرنامج يبقى خفيف.",
