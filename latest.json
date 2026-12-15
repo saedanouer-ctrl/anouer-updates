@@ -10,12 +10,12 @@
                 "size":  3739237
             },
     "lite":  {
-                 "version":  "26.0.319.0",
+                 "version":  "26.0.320.0",
                  "min":  "26.0.190.0",
-                 "files":  180,
+                 "files":  181,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "b2d020bcd516f62e119c50644544c967f375dafca039f38316e173eb4833bd0a",
-                 "size":  3732576
+                 "sha256":  "0f6f33b10892efd0ead6873e58d3d367f73cbe089d220291ab53c3cbfd5e4f22",
+                 "size":  3739237
              },
     "notes":  [
                   "المتجر الإلكتروني: حذف متزامن — تحذف الطلبية من الموقع تتحذف فاتورتها من ANOUER، وتحذف الفاتورة من ANOUER تتحذف الطلبية من الموقع، والسلعة ترجع للمخزون في الجهتين (يحتاج المتجر مربوط).",
