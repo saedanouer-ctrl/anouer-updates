@@ -10,12 +10,12 @@
                 "size":  3754594
             },
     "lite":  {
-                 "version":  "26.0.328.0",
+                 "version":  "26.0.329.0",
                  "min":  "26.0.190.0",
-                 "files":  182,
+                 "files":  184,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "bb375abe789688eff4a9b7db10c8db5631cbdda503daa951df3f2eb8d54dc745",
-                 "size":  3749393
+                 "sha256":  "103f3bea17f8a03f921d57c2051c96bec2caaa6cc0f4653b7f8061559a224b15",
+                 "size":  3754595
              },
     "notes":  [
                   "البحث داخل الفاتورة (Ctrl+F): تصميم 2027 جديد، ورجعو الأزرار اللي كانو مخبّيين (العدد، السابق/التالي، التصفية).",
