@@ -10,12 +10,12 @@
                 "size":  3732575
             },
     "lite":  {
-                 "version":  "26.0.315.0",
+                 "version":  "26.0.319.0",
                  "min":  "26.0.190.0",
                  "files":  180,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "d5eec350e5f5667714de66972d2e133169411b9a793706e17601644782d4f89d",
-                 "size":  3726057
+                 "sha256":  "b2d020bcd516f62e119c50644544c967f375dafca039f38316e173eb4833bd0a",
+                 "size":  3732576
              },
     "notes":  [
                   "مناديب المبيعات: تتبّع المندوب مباشرة — تبعثلو رابط في واتساب، يحلّو ويقبل الموقع، وتشوف وين راه والطريق تاع اليوم في الخريطة (يحتاج المتجر مربوط).",
