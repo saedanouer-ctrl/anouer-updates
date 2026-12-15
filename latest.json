@@ -10,12 +10,12 @@
                 "size":  3744189
             },
     "lite":  {
-                 "version":  "26.0.320.0",
+                 "version":  "26.0.323.0",
                  "min":  "26.0.190.0",
-                 "files":  181,
+                 "files":  182,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "0f6f33b10892efd0ead6873e58d3d367f73cbe089d220291ab53c3cbfd5e4f22",
-                 "size":  3739237
+                 "sha256":  "9b21fc7f5b7bc2e27c69bec0cc4b07b5e32e2e3381f6cfa87f12c86554039490",
+                 "size":  3744190
              },
     "notes":  [
                   "المتجر الإلكتروني: صور GIF المتحرّكة — تحطّها في بطاقة الصنف (حتى 15 ميغا) وتطلع متحرّكة في الموقع وفي الهاتف، وعليها علامة «متحرّكة».",
