@@ -10,12 +10,12 @@
                 "size":  3726057
             },
     "lite":  {
-                 "version":  "26.0.313.0",
+                 "version":  "26.0.315.0",
                  "min":  "26.0.190.0",
                  "files":  180,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "90e16826f857cee81b55535a56a6290bcd666f42a06496d643351e625158ec18",
-                 "size":  3725431
+                 "sha256":  "d5eec350e5f5667714de66972d2e133169411b9a793706e17601644782d4f89d",
+                 "size":  3726057
              },
     "notes":  [
                   "التقارير: البطاقات رجعت مرتّبة والأزرار السريعة في بلاصتهم.",
