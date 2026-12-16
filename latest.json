@@ -10,12 +10,12 @@
                 "size":  3771011
             },
     "lite":  {
-                 "version":  "26.0.332.0",
+                 "version":  "26.0.333.0",
                  "min":  "26.0.190.0",
-                 "files":  186,
+                 "files":  187,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "aab711132e4563ac829a072acda9c9ed223381aafe3950e86a277aa70de69079",
-                 "size":  3766150
+                 "sha256":  "ff37094e1e92060c22b4baca33fe558a2d679c83e9f8cb4d60d0264529fb9867",
+                 "size":  3776476
              },
     "notes":  [
                   "المتجر 🍓: رصيد كل ذوق يتبعث للمتجر أوتوماتيك من البرنامج — الزبون يختار الكمية من كل ذوق.",
