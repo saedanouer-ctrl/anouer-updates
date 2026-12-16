@@ -10,12 +10,12 @@
                 "size":  3766150
             },
     "lite":  {
-                 "version":  "26.0.329.0",
+                 "version":  "26.0.332.0",
                  "min":  "26.0.190.0",
-                 "files":  184,
+                 "files":  186,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "103f3bea17f8a03f921d57c2051c96bec2caaa6cc0f4653b7f8061559a224b15",
-                 "size":  3754595
+                 "sha256":  "aab711132e4563ac829a072acda9c9ed223381aafe3950e86a277aa70de69079",
+                 "size":  3766150
              },
     "notes":  [
                   "ملاحظة العميل 📝🎙️: اكتب ملاحظة في فاتورة الزبون (☰ الخصائص ← الملاحظات) — المرّة الجاية كي تكتب اسمو تطلع نافذة فيها الملاحظة ومذيعة تقراهالك بالصوت.",
