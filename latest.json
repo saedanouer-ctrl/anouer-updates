@@ -10,12 +10,12 @@
                 "size":  4995249
             },
     "lite":  {
-                 "version":  "26.0.341.0",
+                 "version":  "26.0.342.0",
                  "min":  "26.0.190.0",
-                 "files":  191,
+                 "files":  200,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "e4d597386e1dd00fd0491ded2c7069b5a89adc6636f51759728f25d40e90aa44",
-                 "size":  3814893
+                 "sha256":  "d4da459eec597c82f7fb92a80bba354188e104c307591755bf340bf3c1e0a3f5",
+                 "size":  4995250
              },
     "notes":  [
                   "اللغات 🌐: قائمة اللغات تجدّدت — تحية بكل لغة، شارة الاتجاه (RTL/LTR)، تنقّل بالأسهم واختيار سريع بالأرقام 1–8 (Ctrl+Shift+L)، وعنوان النافذة يرجع بالعربية كي ترجع للعربية. ترجمة أكمل لشاشة المبيعات وبطاقة «سعر 5 فما فوق» وزر «بطاقة»."
