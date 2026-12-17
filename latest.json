@@ -10,12 +10,12 @@
                 "size":  3800663
             },
     "lite":  {
-                 "version":  "26.0.338.0",
+                 "version":  "26.0.339.0",
                  "min":  "26.0.190.0",
                  "files":  189,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "4addd72612a27dd1e66b61b8f9f991a7a83d2c3c2fe8516058cba510e5f8f617",
-                 "size":  3800586
+                 "sha256":  "bd0c5e10e901e73f9615e135e21a347b81c3cf0fe0ba61451fa7b29c1b353979",
+                 "size":  3800663
              },
     "notes":  [
                   "المشتريات 📈: نسبة تغيّر السعر (▲ / ▼) تبان حتى كي يكون عمود السعر ضيّق، والتاريخ في الرسالة يبان صحيح.",
