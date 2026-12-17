@@ -10,12 +10,12 @@
                 "size":  3810267
             },
     "lite":  {
-                 "version":  "26.0.339.0",
+                 "version":  "26.0.340.0",
                  "min":  "26.0.190.0",
-                 "files":  189,
+                 "files":  190,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "bd0c5e10e901e73f9615e135e21a347b81c3cf0fe0ba61451fa7b29c1b353979",
-                 "size":  3800663
+                 "sha256":  "e35c2b288938527a96afc6cbd2f8b2626add4553b6b215645229f5253e49301f",
+                 "size":  3810268
              },
     "notes":  [
                   "المبيعات 💳: زر «بطاقة» في شاشة الدفع — الدفع بالماكينة (TPE) يتسجّل «بطاقة بنكية» وما يدخلش للكاشة، وإغلاق الوردية يفرّق الكاش على البطاقة."
