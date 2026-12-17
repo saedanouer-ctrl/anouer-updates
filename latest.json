@@ -10,12 +10,12 @@
                 "size":  3814893
             },
     "lite":  {
-                 "version":  "26.0.340.0",
+                 "version":  "26.0.341.0",
                  "min":  "26.0.190.0",
-                 "files":  190,
+                 "files":  191,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "e35c2b288938527a96afc6cbd2f8b2626add4553b6b215645229f5253e49301f",
-                 "size":  3810268
+                 "sha256":  "e4d597386e1dd00fd0491ded2c7069b5a89adc6636f51759728f25d40e90aa44",
+                 "size":  3814893
              },
     "notes":  [
                   "المبيعات 🏷️: كي توصل الكمية 5 والصنف عندو «سعر 5 فما فوق»، تطلع بطاقة تقترح السعر الأرخص (تطبيق Enter / إبقاء Esc)، وكي تنقص تحت 5 يرجع السعر العادي وحدو."
