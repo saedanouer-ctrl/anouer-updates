@@ -10,12 +10,12 @@
                 "size":  3800586
             },
     "lite":  {
-                 "version":  "26.0.333.0",
+                 "version":  "26.0.338.0",
                  "min":  "26.0.190.0",
-                 "files":  187,
+                 "files":  189,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "ff37094e1e92060c22b4baca33fe558a2d679c83e9f8cb4d60d0264529fb9867",
-                 "size":  3776476
+                 "sha256":  "4addd72612a27dd1e66b61b8f9f991a7a83d2c3c2fe8516058cba510e5f8f617",
+                 "size":  3800586
              },
     "notes":  [
                   "حجوزات المتجر 📦: تبويب «حجوزات المتجر» تعاود تصميمو — تشوف كل حجز، تأكدو ولا تلغيه، والرصيد ينقص منو المحجوز.",
