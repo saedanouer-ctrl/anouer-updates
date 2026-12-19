@@ -10,12 +10,12 @@
                 "size":  5011942
             },
     "lite":  {
-                 "version":  "26.0.344.0",
+                 "version":  "26.0.345.0",
                  "min":  "26.0.190.0",
-                 "files":  200,
+                 "files":  201,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "713719bb29b63d3cf0004e612b5ed29f29305f036e33ac10dd5fe43f830685e3",
-                 "size":  5002577
+                 "sha256":  "83cefdae2e60c670c4d23486e7c54f4a747ede0c84f9f986e52faf1bf2239cf3",
+                 "size":  5011943
              },
     "notes":  [
                   "النافذة 🖥️: على كامل الشاشة تبقى ثابتة — ما تصغرش بالسحب ولا بالنقر المزدوج على الشريط العلوي (كيما كانت تصغر وحدها كي تفتح «مراجعة المبيعات»). تصغر فقط بزر «استعادة الحجم» فوق."
