@@ -10,12 +10,12 @@
                 "size":  5013277
             },
     "lite":  {
-                 "version":  "26.0.346.0",
+                 "version":  "26.0.347.0",
                  "min":  "26.0.190.0",
                  "files":  201,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "d6ab94d2fcc76e5ae2a87c3c61cef797717e1e3f6c4d27f31d98fddc8f4ba513",
-                 "size":  5013055
+                 "sha256":  "1b9c2117a12d543caa1c42e83ebdc993f4e448016573df8b053f26016695685a",
+                 "size":  5013278
              },
     "notes":  [
                   "نافذة الأذواق 🍬: قارئ الباركود يقرأ صنف آخر (أو ذوق آخر) وهي مفتوحة حتى كي يكون Caps Lock مطفي (لوحة فرنسية AZERTY) — قبل كان يقرأ غير كي يكون Caps Lock مفعّل."
