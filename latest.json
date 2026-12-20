@@ -10,12 +10,12 @@
                 "size":  5016379
             },
     "lite":  {
-                 "version":  "26.0.350.0",
+                 "version":  "26.0.351.0",
                  "min":  "26.0.190.0",
                  "files":  201,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "4aec6088a33fa002145ce1766988773552486f3084dd59d8829ddb62f0e3b65f",
-                 "size":  5016180
+                 "sha256":  "9a01348937925470cee88dd06cb02ca71cff4d564ae422a2bda70614a51dd397",
+                 "size":  5016379
              },
     "notes":  [
                   "المشتريات 🛒: كي تبدّل صنف في سطر (▾ أو F4) خصم السطر يبقى كما كان (مثلاً 3% يبقى 3%) — قبل كان يرجع 0 والصافي يزيد."
