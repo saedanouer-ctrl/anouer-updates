@@ -10,12 +10,12 @@
                 "size":  5419802
             },
     "lite":  {
-                 "version":  "26.0.378.0",
+                 "version":  "26.0.380.0",
                  "min":  "26.0.190.0",
-                 "files":  216,
+                 "files":  220,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "a7a2a5246e5f616ce6d77d3978ddea79555016fa20f8ca3b733cd09668fb9805",
-                 "size":  5383431
+                 "sha256":  "e46121d1033ab6a493acd51a12b89a490430981a88fbc1bd039c166c843d36a8",
+                 "size":  5419803
              },
     "notes":  [
                   "💬 جديد «مراجعة مبيعات»: أيقونة واتساب خضراء في كل سطر — العميل ضاعت له الفاتورة؟ اضغطها وتوصله من جديد في هاتفه",
