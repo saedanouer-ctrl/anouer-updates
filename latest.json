@@ -10,12 +10,12 @@
                 "size":  5336253
             },
     "lite":  {
-                 "version":  "26.0.370.0",
+                 "version":  "26.0.376.0",
                  "min":  "26.0.190.0",
-                 "files":  214,
+                 "files":  216,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "5e5176662b38e2d50d6a9de62ec087846a752e61fc7075e5de03b22b35d6561b",
-                 "size":  5222427
+                 "sha256":  "feac8cfa762d07bb18b5ed90b41584c240753d6fb2a6878e7a82403651c89669",
+                 "size":  5336254
              },
     "notes":  [
                   "📱 «ربط البرنامج بالموبايل» تجدّدت بالكامل: خريطة حيّة فوق (الحاسوب ← الشبكة ولا السحابة ← الهواتف) ، وإذا كاين انقطاع يبانلك وين بالضبط",
