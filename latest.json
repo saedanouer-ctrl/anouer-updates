@@ -10,12 +10,12 @@
                 "size":  5383430
             },
     "lite":  {
-                 "version":  "26.0.376.0",
+                 "version":  "26.0.378.0",
                  "min":  "26.0.190.0",
                  "files":  216,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "feac8cfa762d07bb18b5ed90b41584c240753d6fb2a6878e7a82403651c89669",
-                 "size":  5336254
+                 "sha256":  "a7a2a5246e5f616ce6d77d3978ddea79555016fa20f8ca3b733cd09668fb9805",
+                 "size":  5383431
              },
     "notes":  [
                   "📊 «التقارير» تجدّدت بالكامل: راجعنا كل تقرير وصحّحنا الأرقام ، ودروك التقارير تطابق بعضها",
