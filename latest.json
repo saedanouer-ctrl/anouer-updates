@@ -10,12 +10,12 @@
                 "size":  5433872
             },
     "lite":  {
-                 "version":  "26.0.380.0",
+                 "version":  "26.0.381.0",
                  "min":  "26.0.190.0",
-                 "files":  220,
+                 "files":  222,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "e46121d1033ab6a493acd51a12b89a490430981a88fbc1bd039c166c843d36a8",
-                 "size":  5419803
+                 "sha256":  "8dc7328942f25f5f1169ad067705d3c4d0955a81544f5449ba586c84484f9eb5",
+                 "size":  5433873
              },
     "notes":  [
                   "📱 تطبيق الهاتف (رمز «عبر الإنترنت») يعمل بلا إنترنت من جديد وبثبات: يفتح حتى لو انقطع الاتصال في وسط تحديث أو كان الواي فاي بلا إنترنت",
