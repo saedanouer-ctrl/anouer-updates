@@ -10,12 +10,12 @@
                 "size":  5707128
             },
     "lite":  {
-                 "version":  "26.0.381.0",
+                 "version":  "26.0.397.0",
                  "min":  "26.0.190.0",
-                 "files":  222,
+                 "files":  242,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "8dc7328942f25f5f1169ad067705d3c4d0955a81544f5449ba586c84484f9eb5",
-                 "size":  5433873
+                 "sha256":  "756918a7081c6e59adc6652231904b4856858022c61e31256646a8d62484f84a",
+                 "size":  5707128
              },
     "notes":  [
                   "✦ الأذواق: الزبون يقول «نقّص»؟ اختر من أي ذوق",
