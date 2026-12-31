@@ -10,12 +10,12 @@
                 "size":  5789289
             },
     "lite":  {
-                 "version":  "26.0.397.0",
+                 "version":  "26.0.403.0",
                  "min":  "26.0.190.0",
-                 "files":  242,
+                 "files":  245,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "756918a7081c6e59adc6652231904b4856858022c61e31256646a8d62484f84a",
-                 "size":  5707128
+                 "sha256":  "a6dee274a509d8d046bf02d020aace02662ecd0a4185243bd4f059d029e010fa",
+                 "size":  5789290
              },
     "notes":  [
                   "✦ سعر الكرتونة لخلطة الأذواق",
