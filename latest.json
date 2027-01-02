@@ -10,12 +10,12 @@
                 "size":  6246354
             },
     "lite":  {
-                 "version":  "26.0.403.0",
+                 "version":  "27.0.406.0",
                  "min":  "26.0.190.0",
-                 "files":  245,
+                 "files":  247,
                  "url":  "https://raw.githubusercontent.com/saedanouer-ctrl/anouer-updates/main/anouer-lite.zip",
-                 "sha256":  "a6dee274a509d8d046bf02d020aace02662ecd0a4185243bd4f059d029e010fa",
-                 "size":  5789290
+                 "sha256":  "559f871b415a2331e5651cba36c25ffbdafb75dbea3894005af706aff1321e7c",
+                 "size":  6246355
              },
     "notes":  [
                   "✦ التعرف على الصنف بالكاميرا 2027",
